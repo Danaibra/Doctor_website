@@ -1,13 +1,6 @@
-/* ==========================================================
-   Dr. Tanova website styles
-   Layout: header > main > footer on every page.
-   Read top to bottom: 1) variables 2) base 3) layout
-   4) header 5) page parts 6) footer 7) mobile
-   ========================================================== */
-
 
 /* ---------- 1. VARIABLES ----------
-   Change a color or size here and it updates the whole site. */
+   Changing a color or size for updating the whole site. */
 :root {
     --blue-dark:   #12365a;   /* headings, footer background */
     --blue-main:   #1f6fb2;   /* buttons, links, active menu */
@@ -27,7 +20,7 @@
 /* ---------- 2. BASE ----------
    Default look of plain HTML elements. */
 * {
-    box-sizing: border-box;   /* padding does not make boxes wider */
+    box-sizing: border-box;   
 }
 
 body {
@@ -60,10 +53,7 @@ a:focus-visible {
 }
 
 
-/* ---------- 3. LAYOUT HELPERS ----------
-   .container   = centers content and limits its width
-   .section     = vertical space between blocks
-   .text-block  = keeps long text readable (not too wide) */
+/* ---------- 3. LAYOUT HELPERS ----------*/
 .container {
     width: 90%;
     max-width: var(--page-width);
@@ -118,7 +108,7 @@ a:focus-visible {
 }
 
 .menu a:hover,
-.menu a[aria-current="page"] {   /* the page you are on */
+.menu a[aria-current="page"] {   
     background: var(--blue-main);
     color: var(--white);
 }
@@ -174,8 +164,8 @@ a:focus-visible {
 .doctor-photo {
     width: 100%;
     height: auto;
-    aspect-ratio: 4 / 5;      /* same shape for any photo */
-    object-fit: cover;        /* crops instead of stretching */
+    aspect-ratio: 4 / 5;      
+    object-fit: cover;       
     border-radius: var(--radius);
     background: var(--blue-light);
 }
@@ -209,7 +199,7 @@ a:focus-visible {
 
 .button:hover { background: var(--blue-hover); }
 
-/* Contact details: label on top, value below */
+/* Contact details */
 .contact-item {
     padding: 16px 0;
     border-bottom: 1px solid var(--border);
